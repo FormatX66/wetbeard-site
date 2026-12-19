@@ -1,7 +1,7 @@
 {
   "controller": "https://arkmatx.com/aurum/index.php",
-  "controller_http": "200",
-  "controller_error": "",
+  "controller_http": "502",
+  "controller_error": "relay-upstream",
   "nodes_http": "200",
   "nodes_error": "",
   "bbpi4_work_http": "200",
@@ -14,5 +14,5 @@
   "morris_heartbeat_age_seconds": -1,
   "morris_fresh": false,
   "probe_mode": "read-only-state-driven-endpoint-health",
-  "checked_at_utc": "2026-12-19T08:17:51Z"
+  "checked_at_utc": "2026-12-19T13:28:23Z"
 }

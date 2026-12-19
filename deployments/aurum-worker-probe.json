@@ -2,17 +2,17 @@
   "controller": "https://arkmatx.com/aurum/index.php",
   "controller_http": "200",
   "controller_error": "",
-  "nodes_http": "200",
-  "nodes_error": "",
+  "nodes_http": "502",
+  "nodes_error": "relay-upstream",
   "bbpi4_work_http": "200",
   "bbpi4_work_error": "",
   "bbpi4_work_status": "leased",
   "bbpi4_attempts": 1,
   "bbpi4_last_result": "none",
-  "morris_node_present": false,
-  "morris_last_seen_epoch": 0,
+  "morris_node_present": null,
+  "morris_last_seen_epoch": -1,
   "morris_heartbeat_age_seconds": -1,
-  "morris_fresh": false,
+  "morris_fresh": null,
   "probe_mode": "read-only-state-driven-endpoint-health",
-  "checked_at_utc": "2026-12-13T13:47:13Z"
+  "checked_at_utc": "2026-12-19T08:12:41Z"
 }

@@ -4,15 +4,15 @@
   "controller_error": "",
   "nodes_http": "200",
   "nodes_error": "",
-  "bbpi4_work_http": "200",
-  "bbpi4_work_error": "",
-  "bbpi4_work_status": "leased",
-  "bbpi4_attempts": 1,
-  "bbpi4_last_result": "none",
+  "bbpi4_work_http": "502",
+  "bbpi4_work_error": "relay-upstream",
+  "bbpi4_work_status": "unknown",
+  "bbpi4_attempts": -1,
+  "bbpi4_last_result": "unknown",
   "morris_node_present": false,
   "morris_last_seen_epoch": 0,
   "morris_heartbeat_age_seconds": -1,
   "morris_fresh": false,
   "probe_mode": "read-only-state-driven-endpoint-health",
-  "checked_at_utc": "2026-12-19T13:33:01Z"
+  "checked_at_utc": "2026-12-21T02:30:47Z"
 }
